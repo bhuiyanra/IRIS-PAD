@@ -1,0 +1,4 @@
+database,image_path,type,subject_id
+MyLiveDB,MyLiveDB/001_L_1.png,live,001
+MyLiveDB,MyLiveDB/001_L_print.png,print,001
+MyLensDB,MyLensDB/a17.png,contacts,

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irispad"
+version = "0.1.0"
+description = "Iris presentation attack detection with a ResNet-18 trained on 476K images"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Rasel Ahmed Bhuiyan" }]
+dependencies = ["torch>=2.3", "torchvision", "numpy", "pillow>=9.1", "scikit-learn"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["irispad"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,22 @@
+# data, crops, weights and logs never go to GitHub
+data/
+metadata/
+weights/
+checkpoints/
+crop_cache/
+logs/
+*.pt
+*.pth
+*.npy
+*.bmp
+*.tif
+*.tiff
+*_predictions.csv
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+.DS_Store
